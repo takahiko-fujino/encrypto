@@ -1,0 +1,11 @@
+[package]
+name = "encrypto"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+aes-gcm = "0.10.3"
+chacha20poly1305 = "0.11.0-rc.2"
+getrandom = "0.3.4"
